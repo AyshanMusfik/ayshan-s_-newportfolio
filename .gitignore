@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Editor directories and files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary and build artifacts
+*.tmp
+*.bak
+*.cache
+
+# Double-extension upload artifacts (Windows upload quirk)
+# Normalized copies (hero-poster.png, portrait.jpeg) are tracked instead
+*.png.png
+*.jpg.jpeg
+*.jpeg.jpg
+*.webp.webp
+
+# Original TIF/TIFF source files — large CMYK files (40-130 MB each).
+# Web-optimized JPG conversions are committed instead.
+*.tif
+*.tiff
+*.TIF
+*.TIFF
+
+# Asset processing scripts (not needed in production repo)
+scripts/
